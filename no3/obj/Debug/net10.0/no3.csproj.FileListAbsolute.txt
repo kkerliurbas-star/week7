@@ -1,0 +1,4 @@
+C:\Users\kkerl\source\repos\week7\no3\obj\Debug\net10.0\no3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kkerl\source\repos\week7\no3\obj\Debug\net10.0\no3.AssemblyInfoInputs.cache
+C:\Users\kkerl\source\repos\week7\no3\obj\Debug\net10.0\no3.AssemblyInfo.cs
+C:\Users\kkerl\source\repos\week7\no3\obj\Debug\net10.0\no3.csproj.CoreCompileInputs.cache

@@ -1,0 +1,14 @@
+C:\Users\kkerl\source\repos\week7\no2\bin\Debug\net10.0\no2.exe
+C:\Users\kkerl\source\repos\week7\no2\bin\Debug\net10.0\no2.deps.json
+C:\Users\kkerl\source\repos\week7\no2\bin\Debug\net10.0\no2.runtimeconfig.json
+C:\Users\kkerl\source\repos\week7\no2\bin\Debug\net10.0\no2.dll
+C:\Users\kkerl\source\repos\week7\no2\bin\Debug\net10.0\no2.pdb
+C:\Users\kkerl\source\repos\week7\no2\obj\Debug\net10.0\no2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kkerl\source\repos\week7\no2\obj\Debug\net10.0\no2.AssemblyInfoInputs.cache
+C:\Users\kkerl\source\repos\week7\no2\obj\Debug\net10.0\no2.AssemblyInfo.cs
+C:\Users\kkerl\source\repos\week7\no2\obj\Debug\net10.0\no2.csproj.CoreCompileInputs.cache
+C:\Users\kkerl\source\repos\week7\no2\obj\Debug\net10.0\no2.dll
+C:\Users\kkerl\source\repos\week7\no2\obj\Debug\net10.0\refint\no2.dll
+C:\Users\kkerl\source\repos\week7\no2\obj\Debug\net10.0\no2.pdb
+C:\Users\kkerl\source\repos\week7\no2\obj\Debug\net10.0\no2.genruntimeconfig.cache
+C:\Users\kkerl\source\repos\week7\no2\obj\Debug\net10.0\ref\no2.dll
